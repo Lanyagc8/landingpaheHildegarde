@@ -1,0 +1,246 @@
+*{
+  box-sizing:border-box ;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+body{
+  background-color: #F9F8F4;  
+}
+
+
+
+#logo{
+max-inline-size: 30%;
+}
+
+h1{
+  font-size: 5rem; 
+  text-align: center ;
+  color: #2A2A28; 
+  font-family: "Almendra", sans-serif; 
+}
+
+h2{
+  font-size: 3rem;
+  color: #DBAA98 ;
+  font-family: "Almendra", sans-serif;
+}
+
+h3{
+  color:#72735B;
+  font-size:1,7rem;
+  font-family: "Almendra", sans-serif;
+}
+#hero ,.adresse-teal{
+display:block;
+align-content: center;
+margin:auto;
+}
+
+a.lien-texte{
+  color: #017497 ;
+}
+
+a:hover{
+  color:rgb(48, 69, 71);
+}
+
+
+
+a{
+  color:ghostwhite
+}
+section {
+  margin-block: 100px;
+}
+
+.wrapper {
+  max-inline-size: 1200px;
+  margin-inline: auto;
+  border-width: 10px;
+  border-color: #2A2A28;
+}
+
+.two-column-layout{
+  display: grid;
+  gap : 60px ;
+  @media  ( width > 600px  ) {
+  grid-template-columns: 1fr 1fr;
+  }
+   } 
+
+.photos {
+  max-inline-size: 100% ; 
+  border-radius: 25px;
+}
+
+ul,ol li::marker{
+  content: '🌹';
+}
+
+.leaf-text {
+  color: #72735B ;
+}
+
+.teal-text{
+  color:#017497 ;
+}
+
+.leaf-bg{
+  background-color:  #72735B ;
+  color: #ecece6; 
+  padding: 20px;
+  border: none;
+  text-align: center;
+  
+}   
+
+
+/*
+section des adresses dans les deux pages
+*/
+.cream{
+color:#72735B ;
+font-size: 2rem ;
+}
+
+
+.grisaille{
+color: #2A2A28;
+font-size: 2rem ;
+}
+/*
+section des adresses fin de texte et début fond
+ */
+.verriere-bg{
+  background-image: url(../images3/verriere.webp) ;
+  padding: 80px;
+  border: none;
+  border-radius: 25px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  font-size: 2rem;
+}
+/*
+section des adresses fin fond
+ */
+
+ /* ornements adresses*/
+
+ .adresse{
+  max-inline-size: 1200px;
+  align-content: center;
+  display: grid;
+  margin-inline: auto;
+  list-style: none;
+ 
+ }
+.ornement-gauche{
+  min-height: 10em;
+}
+
+
+.ornement-droite {
+max-height: 10em;
+}
+
+/*section formulaire*/
+
+
+
+/* section des avis */
+
+.avis{
+  background-image: url(../images3/parchemin.webp) ;
+  display: grid; 
+  border-radius: 25px;
+  
+  padding: 30px;
+  background-color:  #ecece6;
+}
+
+.rond{
+border-radius: 50% ;
+
+}
+
+
+
+/*section du formulaire*/
+
+.Cases-Formulaire {
+  background-color:  #ecece6;
+  max-inline-size: 1200px; 
+  justify-content: center;
+  display: grid;
+  margin: auto;
+  border-radius:35px;
+  padding: 50px;
+
+ }
+
+form {
+  display: grid;
+  gap: 1rem;
+  justify-content : center;
+     
+}
+
+.form-group {
+  display: grid;
+}
+
+label  {  
+  font-size: 1rem;
+  font-family: "Almendra", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+input , textarea{
+  background: #ecece6;
+  border-color:#2A2A28;
+  border-radius: 16px;
+  padding: 1ex 2ex;    
+}
+
+
+.fine-print{
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.form-group:has(.fine-print) {
+   grid-column: 1/ -1;
+   display: flex;
+   gap: 1ch; 
+}
+
+
+
+button.BTform{
+  border: none;
+  background-color: rgb(13, 103, 111);
+  display: flex;
+  justify-content: center;
+  border-radius: 12px 0px;
+  padding: 12px 24px; 
+  color: #ecece6;
+  justify-self : start;
+}
+
+
+/*fin de la section section du formulaire*/
+
+footer{
+  text-align: center;
+ 
+}
+
+p.leaf-bg{
+  height: 300px; 
+}

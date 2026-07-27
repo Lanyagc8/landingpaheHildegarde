@@ -1,0 +1,58 @@
+
+
+
+.Cases-Formulaire {
+    background-color: #DBAA98;   
+ }
+
+form {
+    display: grid;
+    gap: 1rem;
+    justify : center;
+    max-inline-size: 1200px;
+    
+}
+
+.form-group {
+    display: grid;
+}
+
+label  {  
+    font-size: 1rem;
+    font-family: "Almendra", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+input , textarea{
+   background: #DBAA98;
+    border-color:#2A2A28;
+    border-radius: 16px;
+   /*  color: #ecece6;
+    border : var(--boder);
+    border-color: #2A2A28;
+    border-radius: 16px;
+    accent-color: var(--accent)*/
+    padding: 1ex 2ex;    
+}
+
+
+.fine-print{
+    font-family: "Poppins", sans-serif;
+   font-weight: 300;
+   font-style: normal;
+}
+
+.form-group:has(.fine-print) {
+   grid-column: 1/ -1;
+   display: flex;
+   gap: 1ch; 
+}
+
+.BTform {
+    justify-self : start;
+    background-color: #2A2A28;
+    color: #ecece6;
+    padding: 10px 20px;
+     
+}
